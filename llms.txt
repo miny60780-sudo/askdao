@@ -1,0 +1,16 @@
+# AskDao 问道
+
+> AskDao presents the I Ching (Book of Changes) and Taoist thought as philosophy and culture, for reflection and entertainment. It does not claim to predict the future, and offers no fortune-telling, blessings, or religious services.
+
+## Main pages
+- [Home](https://miny60780-sudo.github.io/askdao/): cast a hexagram by hand and read the 64 hexagrams.
+- [Articles](https://miny60780-sudo.github.io/askdao/articles/index.html): short factual pieces on Chinese seasonal customs and classical texts.
+- [Almanac](https://miny60780-sudo.github.io/askdao/calendar.html): the twenty-four solar terms.
+- [Sources](https://miny60780-sudo.github.io/askdao/sources.html): texts and references used.
+
+## Articles
+- [Winter Solstice and Hexagram 24: The Return of Light](https://miny60780-sudo.github.io/askdao/articles/winter-solstice-hexagram-24.html): 冬至 and Hexagram 24 (复, Return).
+- [Winter Solstice 冬至: Dumplings, Tangyuan and the Count of Nines](https://miny60780-sudo.github.io/askdao/articles/winter-solstice.html)
+- [A Beginner's Guide to the I Ching](https://miny60780-sudo.github.io/askdao/articles/intro-i-ching.html)
+- [Five Elements Tea: Matching a Cup to the Wuxing Cycle](https://miny60780-sudo.github.io/askdao/articles/five-elements-tea.html)
+- [Two States Are Enough: Yin-Yang Lines, DNA and the Binary Code](https://miny60780-sudo.github.io/askdao/articles/yin-yang-and-binary.html)
